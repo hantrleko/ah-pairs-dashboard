@@ -30,7 +30,7 @@ jobs:
         run: pip install -r requirements.txt
       - name: Refresh caches and the default desk
         id: refresh
-        run: python -m ah_pairs.refresh
+        run: python -m ah_pairs.refresh --enable-forward-write
         env:
           AH_PUBLISH_SCAN: "1"
       - name: Commit published files

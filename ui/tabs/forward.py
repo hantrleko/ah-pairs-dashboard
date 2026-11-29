@@ -235,8 +235,8 @@ def render_forward(page) -> None:
     if not index:
         st.markdown(
             tx(
-                """<div class="ef-empty"><h3>尚未启账</h3><p>正式启用后，这里按股票、引擎和预设展示封存时间线；本地演练记录不作为正式前瞻。</p></div>""",
-                """<div class="ef-empty"><h3>Not live yet</h3><p>Once enabled, this page shows the sealed timeline per pair, engine and preset; local rehearsal records do not count as official forward history.</p></div>""",
+                """<div class="ef-empty"><h3>等待首个收盘封存</h3><p>每日刷新写入已开启。下个交易日收盘任务运行后，各股票与预设将从空仓落下第 1 行；本地演练记录不作为正式前瞻。</p></div>""",
+                """<div class="ef-empty"><h3>Awaiting first close</h3><p>Daily forward writes are enabled. After the next weekday close, each pair and preset will seal row 1 starting flat; local rehearsal records do not count.</p></div>""",
             ),
             unsafe_allow_html=True,
         )
@@ -245,12 +245,12 @@ def render_forward(page) -> None:
                 """<div class="ef-verdict">
 <div class="cell"><h4>启账后可见</h4><div class="sub">封存时间线：观察、决策、成交、缺口、更正，只追加不改写</div></div>
 <div class="cell"><h4>口径对照</h4><div class="sub">「当时记录」与「按今天数据重算」并排，差异留痕不拼接净值</div></div>
-<div class="cell"><h4>启账清单</h4><div class="sub">预设已冻结 ✓ · 写入开关 未开 · 上线日 未定</div></div>
+<div class="cell"><h4>启账清单</h4><div class="sub">预设已冻结 ✓ · 写入开关 已开启 ✓ · 首行 待下个收盘封存</div></div>
 </div>""",
                 """<div class="ef-verdict">
 <div class="cell"><h4>WHEN LIVE</h4><div class="sub">A sealed timeline of observations, decisions, fills, gaps and corrections — append-only</div></div>
 <div class="cell"><h4>COMPARISON</h4><div class="sub">As-recorded vs recomputed-with-today side by side; differences stay visible</div></div>
-<div class="cell"><h4>CHECKLIST</h4><div class="sub">presets frozen ✓ · write switch off · inception date undecided</div></div>
+<div class="cell"><h4>CHECKLIST</h4><div class="sub">presets frozen ✓ · write switch on ✓ · row 1 at next close</div></div>
 </div>""",
             ),
             unsafe_allow_html=True,
