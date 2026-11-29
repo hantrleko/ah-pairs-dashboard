@@ -61,16 +61,25 @@ def render() -> None:
     # ---- 选择条：快捷 + 全名单 ----
     codes = universe["a_code"].tolist()
     a_code = current_pair(universe)
-    top = st.columns([2.2, 1.2])
-    with top[0]:
-        pick_cols = st.columns(len(QUICK) + 1)
-        for i, (code, name_zh, name_en) in enumerate(QUICK):
-            if code in codes and pick_cols[i].button(tx(name_zh, name_en), key=f"pq_{code}", width="stretch"):
-                st.session_state["pair_select"] = code
-                st.rerun()
-    with top[1]:
-        labels = {row.a_code: f"{row.name}   {row.a_code} / {row.h_code}" for row in universe.itertuples(index=False)}
-        st.selectbox(tx("公司", "Company"), codes, format_func=lambda code: labels.get(code, code), key="pair_select", label_visibility="collapsed")
+    def _apply_quick() -> None:
+        q = st.session_state.get("quick_pick")
+        if q:
+            st.session_state["pair_select"] = q
+
+    st.pills(
+        tx("快捷", "Quick"),
+        [code for code, _zh, _en in QUICK if code in codes],
+        selection_mode="single",
+        format_func=lambda code: next((tx(zh, en) for c, zh, en in QUICK if c == code), code),
+        label_visibility="collapsed",
+        key="quick_pick",
+        on_change=_apply_quick,
+    )
+    labels = {row.a_code: f"{row.name}   {row.a_code} / {row.h_code}" for row in universe.itertuples(index=False)}
+    def _clear_quick() -> None:
+        st.session_state["quick_pick"] = None
+
+    st.selectbox(tx("公司", "Company"), codes, format_func=lambda code: labels.get(code, code), key="pair_select", label_visibility="collapsed", on_change=_clear_quick)
     a_code = current_pair(universe)
     picked = universe.loc[universe["a_code"] == a_code].iloc[0]
 

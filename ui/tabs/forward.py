@@ -233,11 +233,27 @@ def render_forward(page) -> None:
     )
     index = _ledgers_index()
     if not index:
-        st.info(
+        st.markdown(
             tx(
-                "尚未启账。正式启用后，这里按股票、引擎和预设展示封存时间线；本地演练记录不作为正式前瞻。",
-                "Not live yet. Once enabled, this page shows the sealed timeline per pair, engine and preset; local rehearsal records do not count as official forward history.",
-            )
+                """<div class="ef-empty"><h3>尚未启账</h3><p>正式启用后，这里按股票、引擎和预设展示封存时间线；本地演练记录不作为正式前瞻。</p></div>""",
+                """<div class="ef-empty"><h3>Not live yet</h3><p>Once enabled, this page shows the sealed timeline per pair, engine and preset; local rehearsal records do not count as official forward history.</p></div>""",
+            ),
+            unsafe_allow_html=True,
+        )
+        st.markdown(
+            tx(
+                """<div class="ef-verdict">
+<div class="cell"><h4>启账后可见</h4><div class="sub">封存时间线：观察、决策、成交、缺口、更正，只追加不改写</div></div>
+<div class="cell"><h4>口径对照</h4><div class="sub">「当时记录」与「按今天数据重算」并排，差异留痕不拼接净值</div></div>
+<div class="cell"><h4>启账清单</h4><div class="sub">预设已冻结 ✓ · 写入开关 未开 · 上线日 未定</div></div>
+</div>""",
+                """<div class="ef-verdict">
+<div class="cell"><h4>WHEN LIVE</h4><div class="sub">A sealed timeline of observations, decisions, fills, gaps and corrections — append-only</div></div>
+<div class="cell"><h4>COMPARISON</h4><div class="sub">As-recorded vs recomputed-with-today side by side; differences stay visible</div></div>
+<div class="cell"><h4>CHECKLIST</h4><div class="sub">presets frozen ✓ · write switch off · inception date undecided</div></div>
+</div>""",
+            ),
+            unsafe_allow_html=True,
         )
         return
     names = _names()
