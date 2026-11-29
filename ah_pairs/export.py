@@ -91,6 +91,11 @@ def _png(draw) -> bytes | None:
     plt.rcParams["font.sans-serif"] = [chosen_cjk_font(), "DejaVu Sans"]
     plt.rcParams["axes.unicode_minus"] = False
     fig, ax = plt.subplots(figsize=(8.2, 3.6), dpi=140)
+    fig.patch.set_facecolor("#F4EEE1")
+    ax.set_facecolor("#F4EEE1")
+    for spine in ("left", "bottom"):
+        ax.spines[spine].set_color("#0C3123")
+    ax.tick_params(colors="#0C3123")
     draw(ax)
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
@@ -106,10 +111,10 @@ def spread_png(frame: pd.DataFrame, z_window: int) -> bytes | None:
         spread = frame["spread"]
         mean = spread.rolling(z_window, min_periods=z_window).mean()
         std = spread.rolling(z_window, min_periods=z_window).std()
-        ax.fill_between(frame.index, mean - 2 * std, mean + 2 * std, color="#1f4e79", alpha=0.08)
-        ax.fill_between(frame.index, mean - std, mean + std, color="#1f4e79", alpha=0.16)
+        ax.fill_between(frame.index, mean - 2 * std, mean + 2 * std, color="#0C3123", alpha=0.08)
+        ax.fill_between(frame.index, mean - std, mean + std, color="#0C3123", alpha=0.16)
         ax.plot(frame.index, mean, color="#8a8175", lw=0.8, ls=":")
-        ax.plot(frame.index, spread, color="#1f4e79", lw=1.1)
+        ax.plot(frame.index, spread, color="#0C3123", lw=1.1)
         ax.set_title(tx("交易价差", "Traded spread"))
 
     return _png(draw)
@@ -117,7 +122,7 @@ def spread_png(frame: pd.DataFrame, z_window: int) -> bytes | None:
 
 def equity_png(frame: pd.DataFrame) -> bytes | None:
     def draw(ax):
-        ax.plot(frame.index, frame["equity"], color="#1f4e79", lw=1.3, label="策略")
+        ax.plot(frame.index, frame["equity"], color="#0C3123", lw=1.3, label="策略")
         ax.set_title(tx("策略净值", "Strategy equity"))
 
     return _png(draw)

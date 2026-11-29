@@ -197,7 +197,21 @@ def render() -> None:
             unsafe_allow_html=True,
         )
     else:
-        st.caption(tx("V1.5 的样本外指标在「回测与归因」分区计算。这里的 z 与诊断口径不变。", "V1.5 out-of-sample metrics are computed in the Backtest section. z and diagnostics are unchanged here."))
+        st.markdown(
+            tx(
+                f'''<div class="ef-verdict">
+<div class="cell"><h4>协整 ⓘ</h4><div class="big">EG p {pval(eg["pvalue"])}</div><div class="sub">{"5% 水平上拒绝无协整" if eg["reject_5"] else "目前未能拒绝无协整"}</div></div>
+<div class="cell"><h4>信号</h4><div class="big">z {num(frame["z"].iloc[-1], 2)}</div><div class="sub">z 与诊断口径不变</div></div>
+<div class="cell"><h4>样本外</h4><div class="big">—</div><div class="sub">V1.5 指标在「回测与归因」分区计算</div></div>
+</div>''',
+                f'''<div class="ef-verdict">
+<div class="cell"><h4>COINTEGRATION</h4><div class="big">EG p {pval(eg["pvalue"])}</div><div class="sub">{"rejects no-cointegration at 5%" if eg["reject_5"] else "does not reject at 5%"}</div></div>
+<div class="cell"><h4>SIGNAL</h4><div class="big">z {num(frame["z"].iloc[-1], 2)}</div><div class="sub">z and diagnostics unchanged</div></div>
+<div class="cell"><h4>OUT-OF-SAMPLE</h4><div class="big">—</div><div class="sub">V1.5 metrics are computed in the Backtest section</div></div>
+</div>''',
+            ),
+            unsafe_allow_html=True,
+        )
 
     # ---- 解释条（现阶段复用解释卡三栏） ----
     if engine == "v14":

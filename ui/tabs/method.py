@@ -9,10 +9,55 @@ import streamlit as st
 from ah_pairs.i18n import tx
 
 
+_ANCHORS_ZH = {
+    "**协整。**": "cointegration",
+    "**价格。**": "one-sided",
+    "**交易和前视。**": "t1",
+    "**成本。**": "costs",
+    "**V1.5。**": "v15",
+    "**前瞻账本。**": "ledger",
+}
+_ANCHORS_EN = {
+    "**Cointegration.**": "cointegration",
+    "**Prices.**": "one-sided",
+    "**Trading and look-ahead.**": "t1",
+    "**Costs.**": "costs",
+    "**V1.5.**": "v15",
+    "**The forward ledger.**": "ledger",
+}
+
+
+def _with_anchors(body: str, mapping: dict[str, str]) -> str:
+    escaped = body.replace("<", "&lt;")
+    for lead, anchor in mapping.items():
+        escaped = escaped.replace(lead, f'<a id="{anchor}"></a>{lead}', 1)
+    return escaped
+
+
 def render_method() -> None:
     st.markdown(
         tx(
-            """
+            '<div class="ef-tiles" style="grid-template-columns: repeat(3, minmax(0, 1fr));">'
+            '<div class="tile"><span>口径速查</span><strong style="font-size:0.9rem;font-weight:500">'
+            '<a href="#cointegration">p 值</a> · <a href="#one-sided">单边行情日</a> · <a href="#t1">T+1 成交</a></strong></div>'
+            '<div class="tile"><span>成本与引擎</span><strong style="font-size:0.9rem;font-weight:500">'
+            '<a href="#costs">成本口径</a> · <a href="#v15">v15 样本外</a></strong></div>'
+            '<div class="tile"><span>账本</span><strong style="font-size:0.9rem;font-weight:500">'
+            '<a href="#ledger">前瞻账本原则</a></strong></div>'
+            "</div>",
+            '<div class="ef-tiles" style="grid-template-columns: repeat(3, minmax(0, 1fr));">'
+            '<div class="tile"><span>QUICK REFERENCE</span><strong style="font-size:0.9rem;font-weight:500">'
+            '<a href="#cointegration">p-value</a> · <a href="#one-sided">one-sided days</a> · <a href="#t1">T+1 fills</a></strong></div>'
+            '<div class="tile"><span>COSTS AND ENGINE</span><strong style="font-size:0.9rem;font-weight:500">'
+            '<a href="#costs">cost basis</a> · <a href="#v15">v15 out-of-sample</a></strong></div>'
+            '<div class="tile"><span>LEDGER</span><strong style="font-size:0.9rem;font-weight:500">'
+            '<a href="#ledger">forward ledger rules</a></strong></div>'
+            "</div>",
+        ),
+        unsafe_allow_html=True,
+    )
+    body = tx(
+        """
 **价格。** A 股、H 股用复权收盘价。Yahoo 这条含分红再投资，东财回退用前复权。港股通持有 H 股要缴红利税，复权价不是税后可交易价格。稳定性页可以另下一份未复权收盘，看协整结论变不变。H 股乘以港元兑人民币。协整、β 和 z 只在两边都有成交的日子上估计。单边开市日把已有仓位按开市一边盯市，停市一边收益记 0，当天不新开仓、也不调 β。汇率最多向前填 5 个交易日。
 
 **协整。** Engle–Granger 的原假设是「没有协整」。回归是 `log A = α + β log H + e`，滞后用 AIC。p 值是 MacKinnon 协整 p 值。残差 ADF 用了同一段残差，会偏乐观，不能代替 EG p 值。Johansen 迹检验含常数项。半衰期来自 AR(1)，只在 0 < φ < 1 时有限。
@@ -128,8 +173,8 @@ def render_method() -> None:
 
 **What this is not.** In-sample cointegration need not persist. A and H shares are not convertible. Northbound flow is the two-market total and the daily series stops on 2024-08-16. Southbound flow and the Hang Seng AH premium index are also market series, not this stock’s holding. The regressions only describe same-day association.
             """,
-        )
     )
+    st.markdown(_with_anchors(body, {**_ANCHORS_ZH, **_ANCHORS_EN}), unsafe_allow_html=True)
     changelog = Path(__file__).resolve().parents[2] / "CHANGELOG.md"
     if changelog.exists():
         with st.expander(tx("版本记录", "Changelog")):

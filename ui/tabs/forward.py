@@ -268,11 +268,23 @@ def render_forward(page) -> None:
         return
     preset = get_preset(preset_id)
     h_code = str(rows[-1].get("h_code") or "")
-    c1, c2, c3, c4 = st.columns(4)
-    c1.metric(tx("上线日", "Inception"), str(state.get("inception") or "—"))
-    c2.metric(tx("行情截止", "Data as of"), str(state.get("data_asof") or "—"))
-    c3.metric(tx("当前持仓", "Position"), _position_word(state.get("position") or 0))
-    c4.metric(tx("记录行数", "Rows"), str(len(rows)))
+    st.markdown(
+        tx(
+            f"""<div class="ef-tiles">
+<div class="tile"><span>上线日</span><strong>{state.get("inception") or "—"}</strong></div>
+<div class="tile"><span>行情截止</span><strong>{state.get("data_asof") or "—"}</strong></div>
+<div class="tile"><span>当前持仓</span><strong>{_position_word(state.get("position") or 0)}</strong></div>
+<div class="tile"><span>记录行数</span><strong>{len(rows)}</strong></div>
+</div>""",
+            f"""<div class="ef-tiles">
+<div class="tile"><span>INCEPTION</span><strong>{state.get("inception") or "—"}</strong></div>
+<div class="tile"><span>DATA AS OF</span><strong>{state.get("data_asof") or "—"}</strong></div>
+<div class="tile"><span>POSITION</span><strong>{_position_word(state.get("position") or 0)}</strong></div>
+<div class="tile"><span>ROWS</span><strong>{len(rows)}</strong></div>
+</div>""",
+        ),
+        unsafe_allow_html=True,
+    )
     st.caption(
         tx(
             f"预设版本 v{preset.version}，生效 {preset.effective}。最近实际观察 {str(state.get('last_observed_at', '—'))[:16]}。",
