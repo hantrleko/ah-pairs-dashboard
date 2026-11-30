@@ -1,0 +1,30 @@
+{
+  "a_code": "601601",
+  "data_asof": "2026-11-30",
+  "engine": "v15",
+  "equity": 1.0,
+  "gaps": [],
+  "h_code": "02601",
+  "inception": "2026-11-30",
+  "input_fp": "bbd2a23399305487",
+  "last_date": "2026-11-30",
+  "last_observed_at": "2026-12-01T06:51:56.609554+08:00",
+  "pending": false,
+  "position": 0,
+  "preset_id": "v15-default",
+  "preset_version": 1,
+  "signal": 0,
+  "spec_fp": "e41d9a035460b4dd",
+  "v15": {
+    "locks": {
+      "2026-07-22": {
+        "W_est": 250,
+        "eg_p": 0.05340881257872517,
+        "half_life_at_start": 17.730678519148206,
+        "qualified": false,
+        "z_in": 2.5,
+        "z_out": 0.5
+      }
+    }
+  }
+}

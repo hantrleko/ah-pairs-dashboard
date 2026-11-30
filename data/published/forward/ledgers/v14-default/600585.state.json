@@ -1,0 +1,19 @@
+{
+  "a_code": "600585",
+  "data_asof": "2026-11-30",
+  "engine": "v14",
+  "equity": 1.0,
+  "gaps": [],
+  "h_code": "00914",
+  "inception": "2026-11-30",
+  "input_fp": "64834d42749d6932",
+  "last_date": "2026-11-30",
+  "last_observed_at": "2026-12-01T06:52:00.491416+08:00",
+  "pending": false,
+  "position": 0,
+  "preset_id": "v14-default",
+  "preset_version": 1,
+  "signal": 0,
+  "spec_fp": "04095f56e690d051",
+  "v15": null
+}
