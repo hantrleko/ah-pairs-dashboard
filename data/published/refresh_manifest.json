@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-02T07:12:48.539382+00:00",
-  "generated_at_beijing": "2026-12-02T15:12:48.539382+08:00",
+  "generated_at_utc": "2026-12-03T12:00:16.086127+00:00",
+  "generated_at_beijing": "2026-12-03T20:00:16.086127+08:00",
   "status": "partial",
   "items": [
     {
@@ -8,7 +8,7 @@
       "kind": "aux",
       "status": "updated",
       "data_end": "2024-08-16",
-      "rows": 2801,
+      "rows": 2803,
       "source": "",
       "detail": ""
     },
@@ -16,8 +16,8 @@
       "name": "southbound.parquet",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-01",
-      "rows": 2762,
+      "data_end": "2026-12-03",
+      "rows": 2764,
       "source": "",
       "detail": ""
     },
@@ -34,8 +34,8 @@
       "name": "HKDCNY=X",
       "kind": "core",
       "status": "updated",
-      "data_end": "2026-12-02",
-      "rows": 4406,
+      "data_end": "2026-12-03",
+      "rows": 4407,
       "source": "yahoo",
       "detail": ""
     },
@@ -358,7 +358,7 @@
       "name": "desk 601318",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-02",
+      "data_end": "2026-12-03",
       "rows": null,
       "source": "",
       "detail": ""
@@ -367,7 +367,7 @@
       "name": "desk 601398",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-02",
+      "data_end": "2026-12-03",
       "rows": null,
       "source": "",
       "detail": ""
@@ -376,7 +376,7 @@
       "name": "desk 600036",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-02",
+      "data_end": "2026-12-03",
       "rows": null,
       "source": "",
       "detail": ""
@@ -385,7 +385,7 @@
       "name": "desk 601857",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-02",
+      "data_end": "2026-12-03",
       "rows": null,
       "source": "",
       "detail": ""
@@ -394,7 +394,7 @@
       "name": "borrow",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-02",
+      "data_end": "2026-12-03",
       "rows": 4134,
       "source": "",
       "detail": ""
@@ -413,9 +413,9 @@
       "kind": "aux",
       "status": "stale",
       "data_end": null,
-      "rows": 256,
+      "rows": 128,
       "source": "",
-      "detail": "4 条账本缺口；128 条封存冲突；128 行补回放"
+      "detail": "4 条账本缺口；256 条封存冲突"
     }
   ]
 }
