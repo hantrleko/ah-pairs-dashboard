@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-03T12:00:16.086127+00:00",
-  "generated_at_beijing": "2026-12-03T20:00:16.086127+08:00",
+  "generated_at_utc": "2026-12-04T18:19:02.406279+00:00",
+  "generated_at_beijing": "2026-12-05T02:19:02.406279+08:00",
   "status": "partial",
   "items": [
     {
@@ -8,7 +8,7 @@
       "kind": "aux",
       "status": "updated",
       "data_end": "2024-08-16",
-      "rows": 2803,
+      "rows": 2804,
       "source": "",
       "detail": ""
     },
@@ -16,8 +16,8 @@
       "name": "southbound.parquet",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-03",
-      "rows": 2764,
+      "data_end": "2026-12-04",
+      "rows": 2765,
       "source": "",
       "detail": ""
     },
@@ -34,8 +34,8 @@
       "name": "HKDCNY=X",
       "kind": "core",
       "status": "updated",
-      "data_end": "2026-12-03",
-      "rows": 4407,
+      "data_end": "2026-12-04",
+      "rows": 4408,
       "source": "yahoo",
       "detail": ""
     },
@@ -394,7 +394,7 @@
       "name": "borrow",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-03",
+      "data_end": "2026-12-04",
       "rows": 4134,
       "source": "",
       "detail": ""
@@ -413,9 +413,9 @@
       "kind": "aux",
       "status": "stale",
       "data_end": null,
-      "rows": 128,
+      "rows": 0,
       "source": "",
-      "detail": "4 条账本缺口；256 条封存冲突"
+      "detail": "4 条账本缺口；384 条封存冲突"
     }
   ]
 }
