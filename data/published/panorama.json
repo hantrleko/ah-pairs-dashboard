@@ -1,6 +1,6 @@
 {
   "start": "2018-01-01",
-  "sample_end": "2026-12-03",
+  "sample_end": "2026-12-07",
   "params": {
     "allow_short_a": false,
     "beta_band": 0.1,
