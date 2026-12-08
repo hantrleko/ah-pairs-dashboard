@@ -1,8 +1,8 @@
 {
   "a_code": "601398",
   "start": "2018-01-01",
-  "end": "2026-12-07",
-  "asof": "2026-12-07",
+  "end": "2026-12-08",
+  "asof": "2026-12-08",
   "sample_end": "2026-12-07",
   "include_costs": true,
   "params": {
@@ -56,9 +56,9 @@
     ],
     "n_folds": 8,
     "n_trials": 192,
-    "valid_sharpe_median": 0.17032095000980607,
-    "valid_sharpe_min": -0.6117296471225038,
-    "valid_sharpe_max": 2.0426201186309854,
+    "valid_sharpe_median": 0.1703267266795824,
+    "valid_sharpe_min": -0.6117303594940819,
+    "valid_sharpe_max": 2.042618856209137,
     "train_end": "2018-12-31",
     "valid_start": "2026-01-02",
     "valid_end": "2026-12-07"
