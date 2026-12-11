@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-10T00:20:39.095425+00:00",
-  "generated_at_beijing": "2026-12-10T08:20:39.095425+08:00",
+  "generated_at_utc": "2026-12-11T02:52:33.421110+00:00",
+  "generated_at_beijing": "2026-12-11T10:52:33.421110+08:00",
   "status": "partial",
   "items": [
     {
@@ -8,7 +8,7 @@
       "kind": "aux",
       "status": "updated",
       "data_end": "2024-08-16",
-      "rows": 2807,
+      "rows": 2808,
       "source": "",
       "detail": ""
     },
@@ -16,8 +16,8 @@
       "name": "southbound.parquet",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-09",
-      "rows": 2768,
+      "data_end": "2026-12-10",
+      "rows": 2769,
       "source": "",
       "detail": ""
     },
@@ -34,8 +34,8 @@
       "name": "HKDCNY=X",
       "kind": "core",
       "status": "updated",
-      "data_end": "2026-12-10",
-      "rows": 4412,
+      "data_end": "2026-12-11",
+      "rows": 4413,
       "source": "yahoo",
       "detail": ""
     },
@@ -358,7 +358,7 @@
       "name": "desk 601318",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-09",
+      "data_end": "2026-12-11",
       "rows": null,
       "source": "",
       "detail": ""
@@ -367,7 +367,7 @@
       "name": "desk 601398",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-09",
+      "data_end": "2026-12-11",
       "rows": null,
       "source": "",
       "detail": ""
@@ -376,7 +376,7 @@
       "name": "desk 600036",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-09",
+      "data_end": "2026-12-11",
       "rows": null,
       "source": "",
       "detail": ""
@@ -385,7 +385,7 @@
       "name": "desk 601857",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-09",
+      "data_end": "2026-12-11",
       "rows": null,
       "source": "",
       "detail": ""
@@ -394,7 +394,7 @@
       "name": "borrow",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-10",
+      "data_end": "2026-12-11",
       "rows": 4135,
       "source": "",
       "detail": ""
