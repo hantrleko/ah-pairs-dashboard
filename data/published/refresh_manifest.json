@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-11T02:52:33.421110+00:00",
-  "generated_at_beijing": "2026-12-11T10:52:33.421110+08:00",
+  "generated_at_utc": "2026-12-12T02:46:52.848091+00:00",
+  "generated_at_beijing": "2026-12-12T10:46:52.848091+08:00",
   "status": "partial",
   "items": [
     {
@@ -8,7 +8,7 @@
       "kind": "aux",
       "status": "updated",
       "data_end": "2024-08-16",
-      "rows": 2808,
+      "rows": 2809,
       "source": "",
       "detail": ""
     },
@@ -16,8 +16,8 @@
       "name": "southbound.parquet",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-10",
-      "rows": 2769,
+      "data_end": "2026-12-11",
+      "rows": 2770,
       "source": "",
       "detail": ""
     },
@@ -394,7 +394,7 @@
       "name": "borrow",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-11",
+      "data_end": "2026-12-12",
       "rows": 4135,
       "source": "",
       "detail": ""
@@ -413,9 +413,9 @@
       "kind": "aux",
       "status": "stale",
       "data_end": null,
-      "rows": 256,
+      "rows": 0,
       "source": "",
-      "detail": "4 条账本缺口；512 条封存冲突；128 行补回放"
+      "detail": "4 条账本缺口；640 条封存冲突"
     }
   ]
 }

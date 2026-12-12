@@ -35,14 +35,14 @@
   ],
   "h_code": "02333",
   "inception": "2026-11-30",
-  "input_fp": "50052e4907673d72",
+  "input_fp": "6d62d375f510c07c",
   "last_date": "2026-12-11",
-  "last_observed_at": "2026-12-11T10:52:29.956573+08:00",
-  "pending": true,
+  "last_observed_at": "2026-12-12T10:46:50.955957+08:00",
+  "pending": false,
   "position": 0,
   "preset_id": "v14-strict",
   "preset_version": 1,
-  "signal": 1,
+  "signal": 0,
   "spec_fp": "f7e2d18edfa98370",
   "v15": null
 }
