@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-16T04:32:40.609414+00:00",
-  "generated_at_beijing": "2026-12-16T12:32:40.609414+08:00",
+  "generated_at_utc": "2026-12-16T19:37:30.032618+00:00",
+  "generated_at_beijing": "2026-12-17T03:37:30.032618+08:00",
   "status": "partial",
   "items": [
     {
@@ -8,7 +8,7 @@
       "kind": "aux",
       "status": "updated",
       "data_end": "2024-08-16",
-      "rows": 2811,
+      "rows": 2812,
       "source": "",
       "detail": ""
     },
@@ -16,8 +16,8 @@
       "name": "southbound.parquet",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-15",
-      "rows": 2772,
+      "data_end": "2026-12-16",
+      "rows": 2773,
       "source": "",
       "detail": ""
     },
@@ -358,7 +358,7 @@
       "name": "desk 601318",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-16",
+      "data_end": "2026-12-15",
       "rows": null,
       "source": "",
       "detail": ""
@@ -367,7 +367,7 @@
       "name": "desk 601398",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-16",
+      "data_end": "2026-12-15",
       "rows": null,
       "source": "",
       "detail": ""
@@ -376,7 +376,7 @@
       "name": "desk 600036",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-16",
+      "data_end": "2026-12-15",
       "rows": null,
       "source": "",
       "detail": ""
@@ -385,7 +385,7 @@
       "name": "desk 601857",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-16",
+      "data_end": "2026-12-15",
       "rows": null,
       "source": "",
       "detail": ""
@@ -413,7 +413,7 @@
       "kind": "aux",
       "status": "stale",
       "data_end": null,
-      "rows": 128,
+      "rows": 0,
       "source": "",
       "detail": "4 条账本缺口；800 条封存冲突"
     }

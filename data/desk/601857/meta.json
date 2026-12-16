@@ -3,7 +3,7 @@
   "start": "2018-01-01",
   "end": "2026-12-16",
   "asof": "2026-12-16",
-  "sample_end": "2026-12-16",
+  "sample_end": "2026-12-15",
   "include_costs": true,
   "params": {
     "hedge": "rolling",
@@ -56,11 +56,11 @@
     ],
     "n_folds": 8,
     "n_trials": 192,
-    "valid_sharpe_median": -0.04123441739758925,
-    "valid_sharpe_min": -1.0306371386182034,
-    "valid_sharpe_max": 1.1049934842027027,
+    "valid_sharpe_median": -0.04129279970446706,
+    "valid_sharpe_min": -1.0306333332229476,
+    "valid_sharpe_max": 1.1049878315616928,
     "train_end": "2018-12-31",
     "valid_start": "2026-01-02",
-    "valid_end": "2026-12-16"
+    "valid_end": "2026-12-15"
   }
 }
