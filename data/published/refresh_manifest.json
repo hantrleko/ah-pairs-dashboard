@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-16T19:37:30.032618+00:00",
-  "generated_at_beijing": "2026-12-17T03:37:30.032618+08:00",
+  "generated_at_utc": "2026-12-17T16:00:56.343409+00:00",
+  "generated_at_beijing": "2026-12-18T00:00:56.343409+08:00",
   "status": "partial",
   "items": [
     {
@@ -8,7 +8,7 @@
       "kind": "aux",
       "status": "updated",
       "data_end": "2024-08-16",
-      "rows": 2812,
+      "rows": 2813,
       "source": "",
       "detail": ""
     },
@@ -16,8 +16,8 @@
       "name": "southbound.parquet",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-16",
-      "rows": 2773,
+      "data_end": "2026-12-17",
+      "rows": 2774,
       "source": "",
       "detail": ""
     },
@@ -34,8 +34,8 @@
       "name": "HKDCNY=X",
       "kind": "core",
       "status": "updated",
-      "data_end": "2026-12-16",
-      "rows": 4416,
+      "data_end": "2026-12-17",
+      "rows": 4417,
       "source": "yahoo",
       "detail": ""
     },
@@ -358,7 +358,7 @@
       "name": "desk 601318",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-15",
+      "data_end": "2026-12-17",
       "rows": null,
       "source": "",
       "detail": ""
@@ -367,7 +367,7 @@
       "name": "desk 601398",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-15",
+      "data_end": "2026-12-17",
       "rows": null,
       "source": "",
       "detail": ""
@@ -376,7 +376,7 @@
       "name": "desk 600036",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-15",
+      "data_end": "2026-12-17",
       "rows": null,
       "source": "",
       "detail": ""
@@ -385,7 +385,7 @@
       "name": "desk 601857",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-15",
+      "data_end": "2026-12-17",
       "rows": null,
       "source": "",
       "detail": ""
@@ -413,9 +413,9 @@
       "kind": "aux",
       "status": "stale",
       "data_end": null,
-      "rows": 0,
+      "rows": 128,
       "source": "",
-      "detail": "4 条账本缺口；800 条封存冲突"
+      "detail": "4 条账本缺口；950 条封存冲突"
     }
   ]
 }
