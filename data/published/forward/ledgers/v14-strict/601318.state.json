@@ -2,7 +2,7 @@
   "a_code": "601318",
   "data_asof": "2026-12-18",
   "engine": "v14",
-  "equity": 1.003741268480489,
+  "equity": 1.0037305180700657,
   "gaps": [
     {
       "fills": 0,
@@ -42,9 +42,9 @@
   ],
   "h_code": "02318",
   "inception": "2026-11-30",
-  "input_fp": "cc7acb7aa1e41a7a",
+  "input_fp": "3c6578254785499d",
   "last_date": "2026-12-18",
-  "last_observed_at": "2026-12-18T23:57:25.717461+08:00",
+  "last_observed_at": "2026-12-22T03:22:38.348849+08:00",
   "pending": false,
   "position": 1,
   "preset_id": "v14-strict",
