@@ -1,8 +1,8 @@
 {
   "a_code": "601988",
-  "data_asof": "2026-12-28",
+  "data_asof": "2026-12-29",
   "engine": "v14",
-  "equity": 0.9991394299211902,
+  "equity": 0.9958666976832892,
   "gaps": [
     {
       "fills": 0,
@@ -42,9 +42,9 @@
   ],
   "h_code": "03988",
   "inception": "2026-11-30",
-  "input_fp": "f4b09c4fbd9f7d96",
-  "last_date": "2026-12-28",
-  "last_observed_at": "2026-12-30T01:31:19.735202+08:00",
+  "input_fp": "a83f6bf571f83614",
+  "last_date": "2026-12-29",
+  "last_observed_at": "2026-12-31T01:16:58.367057+08:00",
   "pending": false,
   "position": 1,
   "preset_id": "v14-default",
