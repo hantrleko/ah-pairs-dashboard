@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T17:29:33.654353+00:00",
-  "generated_at_beijing": "2027-01-01T01:29:33.654353+08:00",
+  "generated_at_utc": "2027-01-01T17:42:04.729774+00:00",
+  "generated_at_beijing": "2027-01-02T01:42:04.729774+08:00",
   "status": "partial",
   "items": [
     {
@@ -34,8 +34,8 @@
       "name": "HKDCNY=X",
       "kind": "core",
       "status": "updated",
-      "data_end": "2026-12-31",
-      "rows": 4426,
+      "data_end": "2027-01-01",
+      "rows": 4427,
       "source": "yahoo",
       "detail": ""
     },
@@ -358,7 +358,7 @@
       "name": "desk 601318",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-30",
+      "data_end": "2026-12-31",
       "rows": null,
       "source": "",
       "detail": ""
@@ -367,7 +367,7 @@
       "name": "desk 601398",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-30",
+      "data_end": "2026-12-31",
       "rows": null,
       "source": "",
       "detail": ""
@@ -376,7 +376,7 @@
       "name": "desk 600036",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-30",
+      "data_end": "2026-12-31",
       "rows": null,
       "source": "",
       "detail": ""
@@ -385,7 +385,7 @@
       "name": "desk 601857",
       "kind": "aux",
       "status": "updated",
-      "data_end": "2026-12-30",
+      "data_end": "2026-12-31",
       "rows": null,
       "source": "",
       "detail": ""
